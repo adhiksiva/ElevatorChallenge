@@ -1,5 +1,7 @@
 Elevator Back-end Code Challenge
 
+*Java source files are in the src folder directory
+
 Description:
 I coded the behavior of a single elevator in a building.
 It processes requests from users and takes into account 
